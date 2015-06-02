@@ -5,4 +5,4 @@
 - [ ] set up `authorized_keys` for the new `user`
 - [ ] `sudo apt-get install git`
 - [ ] run through the `.setup.sh` file in this repository
-- [ ] (install ror, node, etc. as necessary)
+- [ ] install ror, node, etc. as necessary

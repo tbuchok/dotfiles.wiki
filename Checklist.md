@@ -8,3 +8,7 @@
 - [ ] `sudo apt-get install git`
 - [ ] run through the `.setup.sh` file in this repository
 - [ ] install ror, node, etc. as necessary
+
+# postgres
+- [ ] `sudo apt-get install "postgresql-9.4"`
+- [ ] [update the `postgres` user password](http://www.postgresql.org/message-id/4D958A35.8030501@hogranch.com)
